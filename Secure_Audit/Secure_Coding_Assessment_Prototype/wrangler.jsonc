@@ -1,0 +1,5 @@
+{
+  "name": "secure-audit",
+  "compatibility_date": "2026-12-15",
+  "main": "./src/index.ts"        // path to your Worker entry point
+}
